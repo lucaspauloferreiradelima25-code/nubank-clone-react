@@ -1,4 +1,4 @@
-io/create[18:54, 12/05/2026] Amor: ​🟣 Nubank Clone Interface - React
+🟣 Nubank Clone Interface - React
 
 ​Este é um projeto de estudo onde repliquei a interface do aplicativo Nubank utilizando React e CSS3. O objetivo foi focar na fidelidade visual e na experiência do usuário (UX).
 
