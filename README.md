@@ -1,70 +1,71 @@
-# Getting Started with Create React App
+io/create[18:54, 12/05/2026] Amor: ​🟣 Nubank Clone Interface - React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+​Este é um projeto de estudo onde repliquei a interface do aplicativo Nubank utilizando React e CSS3. O objetivo foi focar na fidelidade visual e na experiência do usuário (UX).
 
-## Available Scripts
+​🚀 Tecnologias Utilizadas
 
-In the project directory, you can run:
+​React.js: Biblioteca principal para construção da interface.
 
-### `npm start`
+​CSS3: Estilização avançada para garantir o visual impecável.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+​Lucide-React: Biblioteca de ícones utilizada para manter o padrão visual.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+​🛠️ Funcionalidades
 
-### `npm test`
+​Lógica de Exibição de Saldo: Implementação de estado (state) para alternar a visibilidade do saldo ao clicar no ícone do olho.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+​Layout Responsivo: Ajustado para visualização em diferentes dispositivos.
 
-### `npm run build`
+​Componentização: Código organizado de forma profissional e escalável.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+​📸 Pré-visualização
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+​(Dica: Aqui você pode arrastar um print do projeto pronto para dentro do GitHub para os recrutadores verem logo de cara!)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+​Por que isso te ajuda?
 
-### `npm run eject`
+​Um recrutador que vir seu GitHub agora vai entender que você não apenas "copiou código", mas que domina lógica de programação (os Hooks do React) e tem um olho clínico para design (o CSS que você deixou impecável).
+[18:59, 12/05/2026] Amor: ​🛠️ Evolution - Sistema de Gestão para Oficinas
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+​Este projeto foi desenvolvido para oferecer uma interface moderna e funcional para a Evolution, focando na organização de serviços, agendamentos e uma experiência visual limpa para o cliente final.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+​🚀 Tecnologias Aplicadas
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+​React.js: Estrutura robusta para uma interface dinâmica.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+​CSS3 Personalizado: Estilização focada em um visual automotivo moderno e profissional.
 
-## Learn More
+​Componentização: Código limpo e fácil de manter, separado por seções de serviços e contato.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+​💎 Diferenciais do Projeto
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+​Design de Impacto: Interface trabalhada para transmitir autoridade e confiança no setor mecânico.
 
-### Code Splitting
+​Navegação Fluida: Experiência de usuário otimizada para consulta rápida de serviços.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+​Organização de Portfólio: Demonstra capacidade de criar soluções reais para negócios locais.
+[19:29, 12/05/2026] Amor: ​🟣 Nubank Clone Interface - React
 
-### Analyzing the Bundle Size
+​Este projeto é uma reprodução fiel da interface da tela principal do aplicativo Nubank. O foco principal foi o desenvolvimento de uma interface moderna, responsiva e com funcionalidades dinâmicas utilizando as melhores práticas de React.js.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+​🛠️ Tecnologias Utilizadas
 
-### Making a Progressive Web App
+​React.js: Biblioteca principal para a criação dos componentes e gerenciamento de estados.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+​CSS3: Estilização detalhada para replicar a identidade visual do Nubank, incluindo cores e fontes.
 
-### Advanced Configuration
+​Lucide-React: Biblioteca de ícones utilizada para garantir a fidelidade visual do app.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+​Git & GitHub: Controle de versão e hospedagem do código para portfólio.
 
-### Deployment
+​⚙️ Funcionalidades Implementadas
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+​Lógica de Exibição de Saldo: Uso do hook useState para alternar a visibilidade do saldo ao clicar no ícone do olho.
 
-### `npm run build` fails to minify
+​Componentização: Código estruturado de forma limpa, separando as seções de conta, cartões e atalhos.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+​Responsividade: Interface totalmente adaptada para visualização impecável tanto em desktop quanto em dispositivos móveis.
+
+​💡 Objetivo do Projeto
+
+​Este clone demonstra minha capacidade técnica em transformar designs complexos em código funcional, focando em UX (Experiência do Usuário) e lógica de programação moderna. É um projeto fundamental no meu portfólio para posições de Desenvolvedor Front-end Júnior.-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
